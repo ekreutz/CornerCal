@@ -44,7 +44,7 @@ class CalendarController: NSObject {
         locale = Locale.init(identifier: languageIdentifier)
         
         monthFormatter.locale = locale
-        monthFormatter.dateFormat = "MMMM yyyy"
+        monthFormatter.dateFormat = "LLLL yyyy"
         
         weekdays = calendar.veryShortWeekdaySymbols
         daysInWeek = weekdays.count
